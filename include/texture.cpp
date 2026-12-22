@@ -4,7 +4,7 @@
 #include <cstdio>
 
 #define STB_IMAGE_IMPLEMENTATION
-#include <stb/stb_image.h>
+#include <stb_image.h>
 
 
 int LoadTexture(const char* filename, int alpha=255)
