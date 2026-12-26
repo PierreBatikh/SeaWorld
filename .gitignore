@@ -1,1 +1,5 @@
+assets/
+.vscode/
+lib/
+include/GLFW/
 /build/
